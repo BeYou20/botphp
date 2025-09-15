@@ -1,7 +1,7 @@
 <?php
 error_reporting(0);
 
-$token = "8362400349:AAEPeOmPv6IYHF4ngZJ5WzVS4UlD-IlF4l0";
+$token = getenv('BOT_TOKEN'); 
 $admin = 7644806383 ;
 define('API_KEY',$token);
 echo "setWebhook ~> <a href=\"https://api.telegram.org/bot".API_KEY."/setwebhook?url=".$_SERVER['SERVER_NAME']."".$_SERVER['SCRIPT_NAME']."\">https://api.telegram.org/bot".API_KEY."/setwebhook?url=".$_SERVER['SERVER_NAME']."".$_SERVER['SCRIPT_NAME']."</a>";
